@@ -1,3 +1,4 @@
+[[images/Screenshot-gscope.png]]
 # Introduction
 
 Gscope is a Software development tool used to browse C/C++ [and other] source languages.  
