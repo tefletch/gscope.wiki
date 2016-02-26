@@ -13,10 +13,10 @@ Gscope provides all of the search functionality of classic cscope:
     - Global _Definitions_
     - Functions _called by_ a function
     - Functions _calling_ a function
-** Text '''string'''
-** '''Regular Expression''' pattern matching
-** A '''file'''
-** '''Files including''' a file
+    - Literal _string_ Text matching
+    - _Regular Expression_ Text matching
+    - A source _filename_ 
+    - _Files including_ a specified file
 
 * '''Fuzzy parser''' allows ''limited'' cross-referencing of several additional file types:
 **Make files
