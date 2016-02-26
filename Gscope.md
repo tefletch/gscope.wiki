@@ -61,8 +61,8 @@ set up before any useful cross-referencing can occur.  Sometimes re-generating a
 either complex, or very time consuming.  With Gscope, a novice user can be up and running in just a few
 seconds.  From the Linux command prompt, the user simply issues the following two commands:
 
->  # cd my-project-source-dir
->  # gscope -R
+` # cd my-project-source-dir
+  # gscope -R`
 
 To rebuild the database of an active Gscope session, simply select the menu item:
  Commands-->Rebuild Cross Reference
