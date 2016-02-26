@@ -5,7 +5,7 @@ Gscope is a Software development tool used to browse C/C++ [and other] source la
 
 Gscope was originally developed as GUI front end to the classic Unix application "cscope'.  While a lot of original cscope code remains part of gscope, cross-porting, bug fixes, performance enhancements and database format changes to the original ccsope code makes gscope a unique and independent fork of the original cscope code base.
 
-= Features =
+# Features
 
 Gscope provides all of the search functionality of classic cscope:
 
@@ -43,15 +43,15 @@ In addition to core search functionality, Gscope provides these '''additional ca
 *Built in, syntax highlighting text viewer.
 *Expanded text editor compatibility (including SlickEdit integration).
 
-= Why Use Gscope? =
+# Why Use Gscope?
 
 As a developer, you might ask:  Can't I get the same results using grep?  Or maybe you have a modern text editor and/or IDE that builds some of this information for you.
 
 The answer boils down to 3 characteristics:
 
-#Speed
-#Simplicity
-#Scope
+1. Speed
+1. Simplicity
+1. Scope
 
 '''Speed - Application Performance'''<br>
 Gscope is a natively compiled (and optimized) C program that can parse and look-up data extremely quickly
