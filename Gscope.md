@@ -49,12 +49,12 @@ The answer boils down to 3 characteristics:
 1. Simplicity
 1. Scope
 
-'''Speed - Application Performance'''<br>
+**Speed - Application Performance**<br>
 Gscope is a natively compiled (and optimized) C program that can parse and look-up data extremely quickly
-from very large source data sets.  It can also handle insanely large<sup>[1](#myfootnote1)</sup> search result (hundreds of thousands of
+from very large source data sets.  It can also handle insanely large<sup>\[1\](#myfootnote1)</sup> search result (hundreds of thousands of
 hits with tens of thousands of characters-per-source-line).
 
-'''Simplicity of operation (and getting started)'''<br>
+**Simplicity of operation (and getting started)**<br>
 The work-flow of the GUI is simple and intuitive, but where Gscope shines is how easy it is to get going.
 Most Editors and IDEs have fairly complex and stringent cross-reference configuration items that must be
 set up before any useful cross-referencing can occur.  Sometimes re-generating a cross reference is
@@ -71,10 +71,9 @@ Gscope comes configured with a set of defaults that are applicable to most typic
 Some users never touch the default configuration, but there are extensive configuration items available to modify
 the behavior and start-up configuration of Gscope if you feel the need to tweak.
 
-'''Scope'''<br>
+**Scope**<br>
 Unlike some IDEs and Text editors, Gscope parses ALL of the source files in the filesystem(s) specified by the
-source search parameters, independent of the subset of files utilized by a specific product build.  This is useful 
-when many targets are built from various sub-sets of files in a multiple product source code repository and all variants need to be maintained.  Both models (single-subset or all-files search)
+source search parameters, independent of the subset of files utilized by a specific product build.  This is useful when many targets are built from various sub-sets of files in a multiple product source code repository and all variants need to be maintained.  Both models (single-subset or all-files search)
 have their place.  Gscope is an "all inclusive" alternative.
 
 
