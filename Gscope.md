@@ -10,7 +10,7 @@ Gscope was originally developed as GUI front end to the classic Unix application
 Gscope provides all of the search functionality of classic cscope:
 
 * **Search for**
-* All _References_ to a symbol
+- All _References_ to a symbol
 * Global '''Definitions'''
 * * Functions '''called by''' a function
 ** Functions '''calling''' a function
