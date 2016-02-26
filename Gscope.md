@@ -11,9 +11,9 @@ Gscope provides all of the search functionality of classic cscope:
 
 - **Search for**
     - All _References_ to a symbol
-* Global '''Definitions'''
-* * Functions '''called by''' a function
-** Functions '''calling''' a function
+    - Global _Definitions_
+    - Functions _called by_ a function
+    - Functions _calling_ a function
 ** Text '''string'''
 ** '''Regular Expression''' pattern matching
 ** A '''file'''
