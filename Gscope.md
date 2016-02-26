@@ -51,7 +51,7 @@ The answer boils down to 3 characteristics:
 
 **Speed - Application Performance**<br>
 Gscope is a natively compiled (and optimized) C program that can parse and look-up data extremely quickly
-from very large source data sets.  It can also handle insanely large<sup>\[1(#myfootnote1)]</sup> search result (hundreds of thousands of
+from very large source data sets.  It can also handle insanely large<sup>[1(#myfootnote1)]</sup> search result (hundreds of thousands of
 hits with tens of thousands of characters-per-source-line).
 
 **Simplicity of operation (and getting started)**<br>
