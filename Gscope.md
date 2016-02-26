@@ -59,11 +59,9 @@ The work-flow of the GUI is simple and intuitive, but where Gscope shines is how
 `# gscope -R`
 
 To rebuild the database of an active Gscope session, simply select the menu item:
- Commands-->Rebuild Cross Reference
+`Commands-->Rebuild Cross Reference`
 
-Gscope comes configured with a set of defaults that are applicable to most typical users, so initial setup time is zero.
-Some users never touch the default configuration, but there are extensive configuration items available to modify
-the behavior and start-up configuration of Gscope if you feel the need to tweak.
+Gscope comes configured with a set of defaults that are applicable to most users, so initial setup time is nearly zero.  Some users never touch the default configuration, but there are extensive configuration items available to modify the behavior and start-up configuration of Gscope if you feel the need to tweak.
 
 **Scope**<br>
 Unlike some IDEs and Text editors, Gscope parses ALL of the source files in the filesystem(s) specified by the
