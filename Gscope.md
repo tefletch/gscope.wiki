@@ -55,7 +55,7 @@ Gscope is a natively compiled (and optimized) C program that can parse and look-
 **Simplicity of operation (and getting started)**<br>
 The work-flow of the GUI is simple and intuitive, but where Gscope shines is how easy it is to get going.  Most Editors and IDEs have fairly complex and stringent cross-reference configuration items that must be set up before any useful cross-referencing can occur.  Sometimes re-generating a cross reference is either complex, or very time consuming.  With Gscope, a novice user can be up and running in just a few seconds.  From the Linux command prompt, the user simply issues the following two commands:
 
-`# cd \<my-project-source-dir\>`  
+`# cd <my-project-source-dir>`  
 `# gscope -R`
 
 To rebuild the database of an active Gscope session, simply select the menu item:
