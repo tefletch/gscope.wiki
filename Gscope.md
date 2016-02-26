@@ -18,14 +18,12 @@ Gscope provides all of the search functionality of classic cscope:
     - A source _filename_ 
     - _Files including_ a specified file
 
-* '''Fuzzy parser''' allows ''limited'' cross-referencing of several additional file types:
-**Make files
-**Some Linker command files
-**FML
-**Yacc/Bison
+- **Fuzzy parser** allows _limited_ cross-referencing of several additional file types:
+    - Make files
+    - Some Linker command files
+    - Yacc/Bison
 
-In addition to core search functionality, Gscope provides these '''additional capabilities''':
-
+In addition to core search functionality, Gscope provides these additional capabilities:
 * A modern GUI
 * Interactive search history/recall/edit
 * Provides graceful interrupt/cancel of lengthy search operations.
@@ -43,7 +41,6 @@ In addition to core search functionality, Gscope provides these '''additional ca
 * Expanded text editor compatibility (including SlickEdit integration).
 
 # Why Use Gscope?
-
 As a developer, you might ask:  Can't I get the same results using grep?  Or maybe you have a modern text editor and/or IDE that builds some of this information for you.
 
 The answer boils down to 3 characteristics:
