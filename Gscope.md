@@ -10,7 +10,7 @@ Gscope was originally developed as GUI front end to the classic Unix application
 Gscope provides all of the search functionality of classic cscope:
 
 * '''Search for'''
-** All '''References''' to a symbol
+* * All '''References''' to a symbol
 ** Global '''Definitions'''
 ** Functions '''called by''' a function
 ** Functions '''calling''' a function
@@ -40,8 +40,8 @@ In addition to core search functionality, Gscope provides these '''additional ca
 * Extensive behavior configuration options.
 * Reliable and intelligent re-parsing cross reference data
 * 35% Faster source parsing than classic cscope with ~10% smaller cross reference data files.<br>Performance is file I/O limited and is drastically improved when a large file cache [with lots of<br>cache hits] is active.
-*Built in, syntax highlighting text viewer.
-*Expanded text editor compatibility (including SlickEdit integration).
+* Built in, syntax highlighting text viewer.
+* Expanded text editor compatibility (including SlickEdit integration).
 
 # Why Use Gscope?
 
