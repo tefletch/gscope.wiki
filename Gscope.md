@@ -27,19 +27,19 @@ Gscope provides all of the search functionality of classic cscope:
 
 In addition to core search functionality, Gscope provides these '''additional capabilities''':
 
-*A modern GUI
-*Interactive search history/recall/edit
-*Provides graceful interrupt/cancel of lengthy search operations.
-*Save and load search history (between sessions)
-*Save search results to file (Multiple formats: HTML, plain text and CSV)
-*"List all functions" command
-*Session specific, quick-pick, temporary configuration options.
-*"Sticky" application start-up configuration options.
-*Advanced source file search (including recursive directory search with filtering)
-*Enhanced include file search (include search path)
-*Extensive behavior configuration options.
-*Reliable and intelligent re-parsing cross reference data
-*35% Faster source parsing than classic cscope with ~10% smaller cross reference data files.<br>Performance is file I/O limited and is drastically improved when a large file cache [with lots of<br>cache hits] is active.
+* A modern GUI
+* Interactive search history/recall/edit
+* Provides graceful interrupt/cancel of lengthy search operations.
+* Save and load search history (between sessions)
+* Save search results to file (Multiple formats: HTML, plain text and CSV)
+* "List all functions" command
+* Session specific, quick-pick, temporary configuration options.
+* "Sticky" application start-up configuration options.
+* Advanced source file search (including recursive directory search with filtering)
+* Enhanced include file search (include search path)
+* Extensive behavior configuration options.
+* Reliable and intelligent re-parsing cross reference data
+* 35% Faster source parsing than classic cscope with ~10% smaller cross reference data files.<br>Performance is file I/O limited and is drastically improved when a large file cache [with lots of<br>cache hits] is active.
 *Built in, syntax highlighting text viewer.
 *Expanded text editor compatibility (including SlickEdit integration).
 
