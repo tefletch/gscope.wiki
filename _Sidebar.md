@@ -1,1 +1,1 @@
-[test](test)
+[Using Gscope](Using-Gscope.mediawiki)
