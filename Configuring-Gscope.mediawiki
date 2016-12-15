@@ -48,7 +48,8 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 
 == Search and View Tab ==
-[[Image:search_and_view_tab.png]]
+[[images/search_and_view_tab.png]]
+
 '''Search options:'''
 
 * Retain text in search field:  Whenever a search is performed, retain the search term in the search entry field '''[Default: Disabled]'''
