@@ -48,9 +48,7 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 
 == Search and View Tab ==
-{| border="0" cellpadding="10"
-|-
-| [[Image:search_and_view_tab.png]] ||
+[[Image:search_and_view_tab.png]]
 '''Search options:'''
 
 * Retain text in search field:  Whenever a search is performed, retain the search term in the search entry field '''[Default: Disabled]'''
@@ -71,13 +69,9 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 '''Close Button:'''  Close the Gscope Preferences Dialog.
 
-|}
-
 == Cross Reference Tab ==
 
-{| border="0" cellpadding="10"
-|-
-| [[Image:cross_reference_tab.png]] ||
+[[Image:cross_reference_tab.png]]
 '''Start-Up Build Rules'''
 
 * No Rebuild: Do not rebuild the cross reference regardless of the update status of any source files.  '''[Default: Disabled]'''
@@ -91,9 +85,6 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 * Truncate Symbols:  Truncate all symbols to 8 characters.  Old, old compiler compatibility. '''[Default: Disabled]'''
 
 * Compress Symbol Table: Perform dicode compression on symbol table information.  Reduces the size of the cross reference file.  '''[Default: Enabled]'''.
-
-
-|}
 
 '''Automatic Source Code Generation'''
 
@@ -117,9 +108,7 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 == Source File Search Tab ==
 
-{| border="0" cellpadding="10"
-|-
-| [[Image:source_file_search_tab.png]] ||
+[[Image:source_file_search_tab.png]]
 
 '''Search Configuration'''
 
@@ -139,12 +128,9 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 '''Close Button:'''  Close the Gscope Preferences Dialog.
 
-|}
 == File Names Tab ==
 
-{| border="0" cellpadding="10"
-|-
-| [[Image:file_names_tab.png]] ||
+[[Image:file_names_tab.png]]
 
 '''Input Files'''
 
@@ -160,13 +146,10 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 '''Close Button:'''  Close the Gscope Preferences Dialog.
 
-|}
 
 == General Tab ==
 
-{| border="0" cellpadding="10"
-|-
-| [[Image:general_tab.png]] ||
+[[Image:general_tab.png]]
 
 '''Application Behavior Control'''
 
@@ -182,15 +165,11 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 '''Close Button:'''  Close the Gscope Preferences Dialog.
 
-|}
-
 = Quick Config (Transient) Settings =
 
 The "Options" menu on the Gscope main window provides a convenient [temporary] method to modify certain critical configuration items for the remainder of the Gscope session.  It is often desirable to alter these values during a single Gscope session but leave the application start-up configuration unchanged.  Each Quick Config menu item has a check-box that indicates the current state of the particular configuration item.  Select an individual menu item to toggle the check-box for that item.
 
-{| border="0" cellpadding="10"
-|-
-| [[Image:Options_menu.png|550px|thumb]] ||
+[[Image:Options_menu.png|550px|thumb]]
 
 * Toggle Ignore Case during string search
 
@@ -202,4 +181,3 @@ The "Options" menu on the Gscope main window provides a convenient [temporary] m
 
 * Toggle Smart Query mode. '''[Default: Enabled]'''  Smart Query prevents accidental re-submission of the previous search request.   This can be important when large, slow, searches are involved.  When disabled, every query request is made without regard to the prior search.  This menu item is the only place where Smart Query can be configured.
 
-|}
