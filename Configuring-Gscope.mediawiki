@@ -72,7 +72,7 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 == Cross Reference Tab ==
 
-[[Image:cross_reference_tab.png]]
+[[images/Cross_reference_tab.png]]
 '''Start-Up Build Rules'''
 
 * No Rebuild: Do not rebuild the cross reference regardless of the update status of any source files.  '''[Default: Disabled]'''
@@ -109,7 +109,7 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 == Source File Search Tab ==
 
-[[Image:source_file_search_tab.png]]
+[[images/Source_file_search_tab.png]]
 
 '''Search Configuration'''
 
@@ -131,7 +131,7 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 == File Names Tab ==
 
-[[Image:file_names_tab.png]]
+[[images/File_names_tab.png]]
 
 '''Input Files'''
 
@@ -150,7 +150,7 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 == General Tab ==
 
-[[Image:general_tab.png]]
+[[images/General_tab.png]]
 
 '''Application Behavior Control'''
 
@@ -170,7 +170,7 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 The "Options" menu on the Gscope main window provides a convenient [temporary] method to modify certain critical configuration items for the remainder of the Gscope session.  It is often desirable to alter these values during a single Gscope session but leave the application start-up configuration unchanged.  Each Quick Config menu item has a check-box that indicates the current state of the particular configuration item.  Select an individual menu item to toggle the check-box for that item.
 
-[[Image:Options_menu.png|550px|thumb]]
+[[images/Options_menu.png]]
 
 * Toggle Ignore Case during string search
 
