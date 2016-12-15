@@ -58,7 +58,7 @@ All of the primary Gscope functions are available from the main window.  This se
 
 {| border="0" cellpadding="5"
 |-
-| [[images/Gscope_main_tour.png]]
+| [[images/Gscope_main_tour.png|width=600px]]
  ||
 <ol>
 <li>
