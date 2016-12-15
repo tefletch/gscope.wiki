@@ -4,7 +4,7 @@
 
 {| class="wikitable" style="border:2px solid darkblue;"
 ! style="background:darkblue;color:white;"| Option
-! style="background:darkblue;color:white;"| Description
+! style="color:green;"| Description
 |-
 | -?, --help || Show help options
 |-
