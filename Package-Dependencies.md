@@ -4,7 +4,7 @@
 * gtksourceview-2.x
 
 <b>UI Builder</b>
-* glade 2
+* glade 2 (Using automatic C-code generation)
 
 ## Gscope3
 <b>Package Dependencies:</b>
