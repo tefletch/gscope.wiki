@@ -1,4 +1,4 @@
 [Gscope Home](Home)<br>
 [Using Gscope](Using-Gscope)<br>
-[Configuring Gscope](Configuring-Gscope)
+[Configuring Gscope](Configuring-Gscope)<br>
 [Package Dependencies](Package-Dependencies)
