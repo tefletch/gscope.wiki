@@ -196,6 +196,3 @@ Gscope regular expression functionality "truth table" below:
 = Notes =
 
 {{reflist}}
-
-== Category ==
-[[Category: HP Inc]]
