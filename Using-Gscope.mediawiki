@@ -146,11 +146,7 @@ to the new line [and file] selected.
 
 Depending upon your configuration settings, the file viewer will open a new window for every unique file selected, or (optionally) it will utilize only a single window and display only the most recent file selected.
 
-<font color=darkred><b>Inside tip:</b> The file viewer has a context menu {right-click anywhere within the file view window).  From this context-menu you can open the file being displayed in you favorite text editor (if you have it configured).</font>
-|}
-
-
-<font color=darkblue><b>Wiki tip:</b>  If you are having difficulty seeing the desired level of detail for any of these screen shots, double-click on the image to open the image page and then click the image [on the image page] to view the full-resolution image.</font>
+<font color="darkred"><b>Inside tip:</b> The file viewer has a context menu {right-click anywhere within the file view window).  From this context-menu you can open the file being displayed in you favorite text editor (if you have it configured).</font>
 
 
 = Regular Expression Support =
