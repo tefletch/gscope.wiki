@@ -38,7 +38,6 @@ There are many more options and exponentially more permutations of options, but 
 
 By default, Gscope creates and maintains its startup configuration in the users home directory ($HOME/.gscope/.gscoperc).  This default behavior can be overridden in one of two ways:
 
-<ol>
 <li><b>Command line override:</b>  By using the <b>-r ''<filename>''</b> command line option to provide a custom path to a specific config file utilizing any desired path and filename.  Note that if the filename specified does not exist, Gscope will create the file for you.
 <br>
 <br>
@@ -48,7 +47,6 @@ By default, Gscope creates and maintains its startup configuration in the users 
 <li>Rename the 'local' file to any other name, or
 <li>Use the -r command line option (it has the highest precedence).
 </ul>
-</ol>
 <br>
 
 = Main Window Tour =
@@ -60,7 +58,6 @@ All of the primary Gscope functions are available from the main window.  This se
 |-
 | [[images/Gscope_main_tour.png|width=600px]]
  ||
-<ol>
 <li>
  '''Query Input:'''  Type, paste or recall [see #6] search text into this field.  Then either click a search button (#2) or press the enter key.  Note:  Pressing the enter key initiates a default search.  The default search is the same type as the last successful search.  The default search button is always highlighted (in this case the "Find C Identifier" is the default search type).
 </li>
@@ -75,7 +72,6 @@ All of the primary Gscope functions are available from the main window.  This se
 '''Search results list:'''  Upon successful completion of a search operation, Gscope displays all matching source lines in this list.  Horizontal and/or Vertical scroll bars will be rendered whenever they are needed to browse through the entire results list.  A double-click on any single line will open up the matching source file into your viewer/editor at the point of the selected match<ref>There is a non-default configuration item that allows a single-click to open the matching file (see [[Configuring Gscope#General Tab|Configuring Single-Click Open]]).</ref>.
 </li>
 <font color=darkred><b>Inside tip:</b> You can search the contents of the search results list on a column-by-column basis.  To initiate a search, click the column header of the desired column.  Once a column is selected, press CTL-F and an unlabelled entry field will appear on top of the Cancel button (#11).  Enter the desired search text into the newly created entry and the first matching line in the results list will be highlighted.  To traverse previous/next search matches, use the up/down arrow keys.</font>
-</ol>
 |}
 
 <ol start="5">
