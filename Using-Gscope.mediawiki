@@ -105,9 +105,7 @@ All of the primary Gscope functions are available from the main window.  This se
 
 == Command Menu ==
 
-{| border="0" cellpadding="5"
-|-
-| [[Image:Gscope_commands.png]]
+[[images/Gscope_commands.png]]
  ||
 *'''Rebuild Cross Reference:'''  Use this command when the cross reference database is out of sync with recent source file updates.  By default, only the files that have been added/removed/changed are processed.
 
@@ -126,7 +124,6 @@ All of the primary Gscope functions are available from the main window.  This se
 *'''Delete Query Snapshot:'''  Delete the query-history file.
 
 *'''Quit:'''  Exit Gscope.
-|}
 
 == Options Menu ==
 
@@ -145,10 +142,8 @@ The help menu provides 3 items:
 Gscope provides a built in file viewer.  The file viewer performs syntax highlighting of the target source code and highlights the source line that was clicked on the search results list.  Selecting different lines in the search result list will move the source code hightlight
 to the new line [and file] selected.
 
-{| border="0" cellpadding="5"
-|-
-| [[Image:File_viewer.png|800px]]
- ||
+[[images/File_viewer.png|800px]]
+
 Depending upon your configuration settings, the file viewer will open a new window for every unique file selected, or (optionally) it will utilize only a single window and display only the most recent file selected.
 
 <font color=darkred><b>Inside tip:</b> The file viewer has a context menu {right-click anywhere within the file view window).  From this context-menu you can open the file being displayed in you favorite text editor (if you have it configured).</font>
@@ -185,7 +180,5 @@ Gscope regular expression functionality "truth table" below:
 |-
 | Find files including || Yes || Substring, anywhere on a line
 |}
-
-= Notes =
 
 {{reflist}}
