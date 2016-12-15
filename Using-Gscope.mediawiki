@@ -106,7 +106,7 @@ All of the primary Gscope functions are available from the main window.  This se
 == Command Menu ==
 
 [[images/Gscope_commands.png]]
- ||
+
 *'''Rebuild Cross Reference:'''  Use this command when the cross reference database is out of sync with recent source file updates.  By default, only the files that have been added/removed/changed are processed.
 
 *'''List all functions:''' Use this command to list all function definitions in the set of source files found by Gscope.
@@ -139,7 +139,7 @@ The help menu provides 3 items:
 
 = File Viewer =
 
-Gscope provides a built in file viewer.  The file viewer performs syntax highlighting of the target source code and highlights the source line that was clicked on the search results list.  Selecting different lines in the search result list will move the source code hightlight
+Gscope provides a built in file viewer.  The file viewer performs syntax highlighting of the target source code and highlights the source line that was clicked on the search results list.  Selecting different lines in the search result list will move the source code highlight
 to the new line [and file] selected.
 
 [[images/File_viewer.png|800px]]
