@@ -1,14 +1,15 @@
 ## Gscope
-Package Dependencies:
+<b>Package Dependencies:</b>
 * gtk2-2.24.x
 * gtksourceview-2.x
-UI Builder
+
+<b>UI Builder</b>
 * glade 2
 
 ## Gscope3
-Package Dependencies:
+<b>Package Dependencies:</b>
 * gtk+-3.6         
 * gtksourceview-3.8
 
-UI Builder
+<b>UI Builder</b>
 * glade 3.18
