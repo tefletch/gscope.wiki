@@ -73,6 +73,7 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 == Cross Reference Tab ==
 
 [[images/Cross_reference_tab.png]]
+
 '''Start-Up Build Rules'''
 
 * No Rebuild: Do not rebuild the cross reference regardless of the update status of any source files.  '''[Default: Disabled]'''
