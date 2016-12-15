@@ -56,6 +56,7 @@ All of the primary Gscope functions are available from the main window.  This se
 <p>
 </p>
 [[images/Gscope_main_tour.png|width=800px]]
+<ol>
 <li>
  '''Query Input:'''  Type, paste or recall [see #6] search text into this field.  Then either click a search button (#2) or press the enter key.  Note:  Pressing the enter key initiates a default search.  The default search is the same type as the last successful search.  The default search button is always highlighted (in this case the "Find C Identifier" is the default search type).
 </li>
@@ -71,7 +72,6 @@ All of the primary Gscope functions are available from the main window.  This se
 </li>
 <font color=darkred><b>Inside tip:</b> You can search the contents of the search results list on a column-by-column basis.  To initiate a search, click the column header of the desired column.  Once a column is selected, press CTL-F and an unlabelled entry field will appear on top of the Cancel button (#11).  Enter the desired search text into the newly created entry and the first matching line in the results list will be highlighted.  To traverse previous/next search matches, use the up/down arrow keys.</font>
 
-<ol start="5">
 <li>
 '''Main Toolbar:'''  This toolbar hosts all of the secondary, and non-search related commands and configuration items via drop-down menus.  The drop down menus are described [[Using Gscope#Main Toolbar|Main Toolbar]]
 </li>
