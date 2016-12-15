@@ -1,4 +1,4 @@
-[[Gscope|Gscope Home]]
+[[Home|Gscope Home]]
 
 = Use Models =
 
