@@ -48,7 +48,7 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 
 == Search and View Tab ==
-[[images/search_and_view_tab.png]]
+[[images/Search_and_view_tab.png]]
 
 '''Search options:'''
 
