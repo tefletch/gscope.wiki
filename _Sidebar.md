@@ -2,3 +2,4 @@
 [Using Gscope](Using-Gscope)<br>
 [Configuring Gscope](Configuring-Gscope)<br>
 [Package Dependencies](Package-Dependencies)
+[Release Notes](Gscope-Release-Notes)
