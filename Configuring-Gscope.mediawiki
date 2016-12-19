@@ -33,7 +33,7 @@
 |-
 | -r, --rcFile=FILE || Start Gscope using the preferences info from FILE.
 |-
-| -R, --recurseDir || Recursively search all sub-directories %91Default = search below <current-dir>] for source files.
+| -R, --recurseDir || Recursively search all sub-directories ![Default = search below <current-dir>] for source files.
 |-
 | -S, --srcDir=DIRECTORY || Search the specified directory for source files.  When used with -R, use DIRECTORY as the root directory of the recursive search.
 |-
