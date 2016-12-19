@@ -25,7 +25,7 @@
 |-
 | -d, --noBuild || Do not update the crosss-reference file.
 |-
-| -f, --refFile=FILE || Use the filename specified as the cross reference [output] file name instead of 'cscope.out'.
+| -f, --refFile=FILE || Use the filename specified as the cross reference <nowiki>[output]</nowiki> file name instead of 'cscope.out'.
 |-
 | -i, --nameFile=FILE || Use the filename specified as the list of source files to cross-reference.
 |-
@@ -44,7 +44,7 @@
 
 = Start-up Preferences =
 
-The 'sticky' [cross-session] Gscope start-up preferences are configured via the 5 tabs of the "Start-up Preferences" dialog.  This dialog is accessed from the main Gscope window using the "Options-->Start-up Preferences" menu item.
+The 'sticky' <nowiki>cross-session]</nowiki> Gscope start-up preferences are configured via the 5 tabs of the "Start-up Preferences" dialog.  This dialog is accessed from the main Gscope window using the "Options-->Start-up Preferences" menu item.
 
 
 == Search and View Tab ==
@@ -52,21 +52,21 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 '''Search options:'''
 
-* Retain text in search field:  Whenever a search is performed, retain the search term in the search entry field '''[Default: Disabled]'''
+* Retain text in search field:  Whenever a search is performed, retain the search term in the search entry field '''<nowiki>Default: Disabled]</nowiki>'''
 
-* Retain text [only] when search fails: Whenever a search fails, retain the search term in the search entry field.  If the search succeeds and "Retain text in search field" is disabled, the search entry is cleared.  '''[Default: Disabled]'''
+* Retain text <nowiki>[only]</nowiki> when search fails: Whenever a search fails, retain the search term in the search entry field.  If the search succeeds and "Retain text in search field" is disabled, the search entry is cleared.  '''<nowiki>[Default: Disabled]</nowiki>'''
 
-* Ignore case during search:  Perform case-insensitive string searches '''[Default: Disabled]'''
+* Ignore case during search:  Perform case-insensitive string searches '''<nowiki>[Default: Disabled]</nowiki>'''
 
 
 '''File View Options:'''
 
-* Use Gscope's built-in file viewer:  Use the built-in, syntax highlighting, file viewer.  '''[Default: Enabled]'''
-* Reuse the File View Window:  Use a single window to view files using the built in file viewer (instead of one file viewer window per source file)  '''[Default: Disabled, irrelevant if File Viewer is disabled]'''.
+* Use Gscope's built-in file viewer:  Use the built-in, syntax highlighting, file viewer.  '''<nowiki>[Default: Enabled]</nowiki>'''
+* Reuse the File View Window:  Use a single window to view files using the built in file viewer (instead of one file viewer window per source file)  '''<nowiki>[Default: Disabled, irrelevant if File Viewer is disabled]</nowiki>'''.
 
-* Use text editor:  Use an external text editor instead of the Gscope file viewer. '''[Default: Disabled]'''
+* Use text editor:  Use an external text editor instead of the Gscope file viewer. '''<nowiki>[Default: Disabled]</nowiki>'''
 
-* Text Editor Entry Field:  The path to your favorite text editor.  '''[Default: /bin/vi]'''
+* Text Editor Entry Field:  The path to your favorite text editor.  '''<nowiki>[Default: /bin/vi]</nowiki>'''
 
 '''Close Button:'''  Close the Gscope Preferences Dialog.
 
