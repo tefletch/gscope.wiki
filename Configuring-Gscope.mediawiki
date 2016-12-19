@@ -167,7 +167,7 @@ The 'sticky' [cross-session] Gscope start-up preferences are configured via the 
 
 '''Support Applications'''
 
-* Terminal App:  The command used to open a terminal window from the search results [Open Containing Folder] context menu.  '''[Default:  gnome-terminal --working-directory=%s]'''
+* Terminal App:  The command used to open a terminal window from the search results \[Open Containing Folder\] context menu.  '''[Default:  gnome-terminal --working-directory=%s]'''
 
 * File Manager:  The file manager browser to open from the search results [Browse Containing Folder] context menu.  '''[Default: nautilus %s]'''
 
