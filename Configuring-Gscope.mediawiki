@@ -157,7 +157,7 @@ The 'sticky' <nowiki>cross-session]</nowiki> Gscope start-up preferences are con
 
 * Present a confirmation dialog before exiting Gscope.  '''<nowiki>[Default: Enabled]</nowiki>'''
 
-* Show Icons in Menus.  Show icons in menus (if your version of GTK libraries supports it).  '''<nowiki>[Default: Enabled]<nowiki>'''  This item will be grayed-out if your GTK library does not support menu icon management.
+* Show Icons in Menus.  Show icons in menus (if your version of GTK libraries supports it).  '''<nowiki>[Default: Enabled]</nowiki>'''  This item will be grayed-out if your GTK library does not support menu icon management.
 
 * Single-click open: When enabled, a single-click on a search result line will open the corresponding source file at the match location.  When disabled, a double-click is required to open the file.  '''<nowiki>[Default: Disabled]</nowiki>'''
 
