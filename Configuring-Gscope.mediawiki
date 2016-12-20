@@ -86,7 +86,7 @@ The 'sticky' <nowiki>cross-session]</nowiki> Gscope start-up preferences are con
 
 * Truncate Symbols:  Truncate all symbols to 8 characters.  Old, old compiler compatibility. '''<nowiki>[Default: Disabled]</nowiki>'''
 
-* Compress Symbol Table: Perform dicode compression on symbol table information.  Reduces the size of the cross reference file.  '''<nowiki>Default: Enabled]</nowiki>'''.
+* Compress Symbol Table: Perform dicode compression on symbol table information.  Reduces the size of the cross reference file.  '''<nowiki>[Default: Enabled]</nowiki>'''.
 
 '''Automatic Source Code Generation'''
 
