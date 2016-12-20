@@ -1,7 +1,7 @@
 [[images/Screenshot-gscope.png|width=600px|align=right]]
 # Introduction
 
-Gscope is a Software development tool used to browse C/C++ [and other] source languages.  
+Gscope is a Software development tool used to browse C/C++ <nowiki>[and other]</nowiki> source languages.  
 
 Gscope was originally developed as GUI front end to the classic Unix application "cscope'.  While portions of original cscope code remains part of gscope, cross-porting, bug fixes, performance enhancements and database format changes to the original ccsope code makes gscope a unique and independent fork of the original cscope open source project.
 
@@ -36,7 +36,7 @@ In addition to core search functionality, Gscope provides these additional capab
 * Enhanced include file search (include search path)
 * Extensive behavior configuration options.
 * Reliable and intelligent re-parsing cross reference data
-* 35% Faster source parsing than classic cscope with ~10% smaller cross reference data files.<br>Performance is file I/O limited and is drastically improved when a large file cache [with lots of<br>cache hits] is active.
+* 35% Faster source parsing than classic cscope with ~10% smaller cross reference data files.<br>Performance is file I/O limited and is drastically improved when a large file cache <nowiki>[with lots of<br>cache hits]</nowiki> is active.
 * Built in, syntax highlighting text viewer.
 * Expanded text editor compatibility (including SlickEdit integration).
 
