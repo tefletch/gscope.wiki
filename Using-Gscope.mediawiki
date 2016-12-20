@@ -98,7 +98,6 @@ All of the primary Gscope functions are available from the main window.  This se
 </li>
 </ol>
 <br>
-
 ==Notes==
 <references />
 
