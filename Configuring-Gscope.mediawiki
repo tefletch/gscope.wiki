@@ -52,7 +52,7 @@ The 'sticky' <nowiki>cross-session]</nowiki> Gscope start-up preferences are con
 
 '''Search options:'''
 
-* Retain text in search field:  Whenever a search is performed, retain the search term in the search entry field '''<nowiki>Default: Disabled]</nowiki>'''
+* Retain text in search field:  Whenever a search is performed, retain the search term in the search entry field '''<nowiki>[Default: Disabled]</nowiki>'''
 
 * Retain text <nowiki>[only]</nowiki> when search fails: Whenever a search fails, retain the search term in the search entry field.  If the search succeeds and "Retain text in search field" is disabled, the search entry is cleared.  '''<nowiki>[Default: Disabled]</nowiki>'''
 
@@ -76,35 +76,35 @@ The 'sticky' <nowiki>cross-session]</nowiki> Gscope start-up preferences are con
 
 '''Start-Up Build Rules'''
 
-* No Rebuild: Do not rebuild the cross reference regardless of the update status of any source files.  '''[Default: Disabled]'''
+* No Rebuild: Do not rebuild the cross reference regardless of the update status of any source files.  '''<nowiki>[Default: Disabled]</nowiki>'''
 
-* Rebuild if needed:  Let Gscope decide what type of rebuild to perform.  Gscope will perform a full or partial cross reference rebuild based on the state of the existing cross reference file, if any, and the status of the source files.  It is highly recommended that this mode be set for virtually every situation.  '''[Default: Enabled]'''
+* Rebuild if needed:  Let Gscope decide what type of rebuild to perform.  Gscope will perform a full or partial cross reference rebuild based on the state of the existing cross reference file, if any, and the status of the source files.  It is highly recommended that this mode be set for virtually every situation.  '''<nowiki>[Default: Enabled]</nowiki>'''
 
-* Force Rebuild:  Always perform a full rebuild of the entire cross reference database.  This mode is primarily used for debugging purposes and would be slow and wasteful under normal circumstances. '''[Default: Disabled]'''
+* Force Rebuild:  Always perform a full rebuild of the entire cross reference database.  This mode is primarily used for debugging purposes and would be slow and wasteful under normal circumstances. '''<nowiki>[Default: Disabled]</nowiki>'''
 
 '''Cross Reference Properties'''
 
-* Truncate Symbols:  Truncate all symbols to 8 characters.  Old, old compiler compatibility. '''[Default: Disabled]'''
+* Truncate Symbols:  Truncate all symbols to 8 characters.  Old, old compiler compatibility. '''<nowiki>[Default: Disabled]</nowiki>'''
 
-* Compress Symbol Table: Perform dicode compression on symbol table information.  Reduces the size of the cross reference file.  '''[Default: Enabled]'''.
+* Compress Symbol Table: Perform dicode compression on symbol table information.  Reduces the size of the cross reference file.  '''<nowiki>Default: Enabled]</nowiki>'''.
 
 '''Automatic Source Code Generation'''
 
-* Local cache storage:  The (preferrably local) storage location for autogen cache data. '''[Default:  /work]'''
+* Local cache storage:  The (preferrably local) storage location for autogen cache data. '''<nowiki>[Default:  /work]</nowiki>'''
 
 * My cache path:  (Informational only) The current cache directory path (for this session).
 
-* Cache garbage collection threshold:  The maximum number of session-specific autogen caches to create before performing clean-up.  '''[Default = 10, Minimum = 10, Maximum = 100]'''
+* Cache garbage collection threshold:  The maximum number of session-specific autogen caches to create before performing clean-up.  '''<nowiki>[Default = 10, Minimum = 10, Maximum = 100]</nowiki>'''
 
-* Autogen enable (gears) checkbox:  Enable/Disable automatic source code generation for Gscope. '''[Default: enabled]'''
+* Autogen enable (gears) checkbox:  Enable/Disable automatic source code generation for Gscope. '''<nowiki>[Default: enabled]</nowiki>'''
 
-* Suffix: The suffix (file type) to be compiled '''[Default: .proto = Google Protocol Buffer C-Source]'''  ''Note: The '''Suffix''' (e.g. proto)  must appear in the source file search list (see Source File Search tab: File Suffix List) or no files of type suffix will be processed.''
+* Suffix: The suffix (file type) to be compiled '''<nowiki>[Default: .proto = Google Protocol Buffer C-Source]</nowiki>'''  ''Note: The '''Suffix''' (e.g. proto)  must appear in the source file search list (see Source File Search tab: File Suffix List) or no files of type suffix will be processed.''
 
-* Command:  The "Compile" command for the file type specified by Suffix.  '''[Default: protoc-c_latest = Sirius production protobuf compiler]'''
+* Command:  The "Compile" command for the file type specified by Suffix.  '''<nowiki>[Default: protoc-c_latest = Sirius production protobuf compiler]</nowiki>'''
 
-* GenID:  A conventional file name add-on that indicates a generated source file from a specific file (suffix) type.  '''[Default: .pb-c]'''
+* GenID:  A conventional file name add-on that indicates a generated source file from a specific file (suffix) type.  '''<nowiki>[Default: .pb-c]</nowiki>'''
 
-* Search Root Override:  Apply a unique search "root" location to be used for finding (suffix) type files.  '''[Default:  Null = The current Gscope source file search domain]'''
+* Search Root Override:  Apply a unique search "root" location to be used for finding (suffix) type files.  '''<nowiki>[Default:  Null = The current Gscope source file search domain]</nowiki>'''
 
 '''Close Button:'''  Close the Gscope Preferences Dialog.
 
@@ -114,19 +114,19 @@ The 'sticky' <nowiki>cross-session]</nowiki> Gscope start-up preferences are con
 
 '''Search Configuration'''
 
-* File Suffix List:  A delimited list of file extensions that indicate source file types that should be included in the cross reference.  The delimiter character can be any single character that does not normally appear in a file specification.  By default, the colon character ':' is used.  '''[Default:  :c:h:cpp:hpp:arm:fml:mf:l:y:s:ls:lnk:  ]'''
+* File Suffix List:  A delimited list of file extensions that indicate source file types that should be included in the cross reference.  The delimiter character can be any single character that does not normally appear in a file specification.  By default, the colon character ':' is used.  '''<nowiki>[Default:  :c:h:cpp:hpp:arm:fml:mf:l:y:s:ls:lnk:  ]</nowiki>'''
 
-* Typeless File List:  A delimited list of 'no-extension' files that should be considered source files.  '''[Default:   :Makefile: ]'''
+* Typeless File List:  A delimited list of 'no-extension' files that should be considered source files.  '''<nowiki>[Default:   :Makefile: ]</nowiki>'''
 
-* Include File Search Path:  A delimited list of paths to search for unresolved #include files.  '''[Default:  Empty]'''
+* Include File Search Path:  A delimited list of paths to search for unresolved #include files.  '''<nowiki>[Default:  Empty]</nowiki>'''
 
 '''Search Controls'''
 
-* Recursive Search Mode:  Perform a recursive source file search.  '''[Default: Disabled]'''
+* Recursive Search Mode:  Perform a recursive source file search.  '''<nowiki>[Default: Disabled]</nowiki>'''
 
-* Source Directory:  The directory [or root directory in the case of recursive search] to look for source files.  '''[Default:  Empty = Current Working Directory]'''
+* Source Directory:  The directory <nowiki>[or root directory in the case of recursive search]</nowiki> to look for source files.  '''<nowiki>[Default:  Empty = Current Working Directory]</nowiki>'''
 
-* Ignored Directory List:  A delimited list of directory names that are ignored during source file searches.  '''Note:  This functionality is different from previous versions of Gscope.'''  Prior versions only excluded directories at the root of the recursive search tree.  Now this filter ignores any matching directory anywhere in the search hierarchy.  '''[Default:  :validation: ]'''
+* Ignored Directory List:  A delimited list of directory names that are ignored during source file searches.  '''Note:  This functionality is different from previous versions of Gscope.'''  Prior versions only excluded directories at the root of the recursive search tree.  Now this filter ignores any matching directory anywhere in the search hierarchy.  '''<nowiki>[Default:  :validation: ]</nowiki>'''
 
 '''Close Button:'''  Close the Gscope Preferences Dialog.
 
@@ -136,15 +136,15 @@ The 'sticky' <nowiki>cross-session]</nowiki> Gscope start-up preferences are con
 
 '''Input Files'''
 
-* Source file name list:  A plain text file that provides the path names for all of the files to be cross-referenced.  '''[Default: Empty]'''
+* Source file name list:  A plain text file that provides the path names for all of the files to be cross-referenced.  '''<nowiki>[Default: Empty]</nowiki>'''
 
 * Start Up Preference File:  A read-only indicator of the preferences file currently active for this session.  See the -r command line option.
 
 '''Output Files'''
 
-* Cross Reference File:  The file name used to save Gscope cross-reference data.  '''[Default: cscope.out]'''  Note:  If you are using vim with "cscope-mode" enabled, you should change this filename to something else.  The cross-reference file generated by Gscope is no longer compatible with classic cscope.
+* Cross Reference File:  The file name used to save Gscope cross-reference data.  '''<nowiki>[Default: cscope.out]</nowiki>'''  Note:  If you are using vim with "cscope-mode" enabled, you should change this filename to something else.  The cross-reference file generated by Gscope is no longer compatible with classic cscope.
 
-* Search Log:  Log the results of a recursive source file search operation to the specified file.  Primarily a debugging tool, but sometimes useful to verify source file coverage.  '''[Default:  Disabled]'''
+* Search Log:  Log the results of a recursive source file search operation to the specified file.  Primarily a debugging tool, but sometimes useful to verify source file coverage.  '''<nowiki>[Default:  Disabled]</nowiki>'''
 
 '''Close Button:'''  Close the Gscope Preferences Dialog.
 
@@ -155,27 +155,27 @@ The 'sticky' <nowiki>cross-session]</nowiki> Gscope start-up preferences are con
 
 '''Application Behavior Control'''
 
-* Present a confirmation dialog before exiting Gscope.  '''[Default: Enabled]'''
+* Present a confirmation dialog before exiting Gscope.  '''<nowiki>[Default: Enabled]</nowiki>'''
 
-* Show Icons in Menus.  Show icons in menus (if your version of GTK libraries supports it).  '''[Default: Enabled]'''  This item will be grayed-out if your GTK library does not support menu icon management.
+* Show Icons in Menus.  Show icons in menus (if your version of GTK libraries supports it).  '''<nowiki>[Default: Enabled]<nowiki>'''  This item will be grayed-out if your GTK library does not support menu icon management.
 
-* Single-click open: When enabled, a single-click on a search result line will open the corresponding source file at the match location.  When disabled, a double-click is required to open the file.  '''[Default: Disabled]'''
+* Single-click open: When enabled, a single-click on a search result line will open the corresponding source file at the match location.  When disabled, a double-click is required to open the file.  '''<nowiki>[Default: Disabled]</nowiki>'''
 
 '''Debug Settings'''
 
-* List include files on stdout:  Primarily a debugging tool, but can be used to find the path where a "found" #include file came from.  '''[Default:  Disabled]'''
+* List include files on stdout:  Primarily a debugging tool, but can be used to find the path where a "found" #include file came from.  '''<nowiki>[Default:  Disabled]</nowiki>'''
 
 '''Support Applications'''
 
-* Terminal App:  The command used to open a terminal window from the search results \[Open Containing Folder\] context menu.  '''[Default:  gnome-terminal --working-directory=%s]'''
+* Terminal App:  The command used to open a terminal window from the search results <nowiki>[Open Containing Folder]</nowiki> context menu.  '''<nowiki>[Default:  gnome-terminal --working-directory=%s]</nowiki>'''
 
-* File Manager:  The file manager browser to open from the search results [Browse Containing Folder] context menu.  '''[Default: nautilus %s]'''
+* File Manager:  The file manager browser to open from the search results <nowiki>[Browse Containing Folder]</nowiki> context menu.  '''<nowiki>[Default: nautilus %s]</nowiki>'''
 
 '''Close Button:'''  Close the Gscope Preferences Dialog.
 
 = Quick Config (Transient) Settings =
 
-The "Options" menu on the Gscope main window provides a convenient [temporary] method to modify certain critical configuration items for the remainder of the Gscope session.  It is often desirable to alter these values during a single Gscope session but leave the application start-up configuration unchanged.  Each Quick Config menu item has a check-box that indicates the current state of the particular configuration item.  Select an individual menu item to toggle the check-box for that item.
+The "Options" menu on the Gscope main window provides a convenient <nowiki>[temporary]</nowiki> method to modify certain critical configuration items for the remainder of the Gscope session.  It is often desirable to alter these values during a single Gscope session but leave the application start-up configuration unchanged.  Each Quick Config menu item has a check-box that indicates the current state of the particular configuration item.  Select an individual menu item to toggle the check-box for that item.
 
 [[images/Options_menu.png]]
 
@@ -187,5 +187,5 @@ The "Options" menu on the Gscope main window provides a convenient [temporary] m
 
 * Toggle Retain Query Input mode.
 
-* Toggle Smart Query mode. '''[Default: Enabled]'''  Smart Query prevents accidental re-submission of the previous search request.   This can be important when large, slow, searches are involved.  When disabled, every query request is made without regard to the prior search.  This menu item is the only place where Smart Query can be configured.
+* Toggle Smart Query mode. '''<nowiki>[Default: Enabled]</nowiki>'''  Smart Query prevents accidental re-submission of the previous search request.   This can be important when large, slow, searches are involved.  When disabled, every query request is made without regard to the prior search.  This menu item is the only place where Smart Query can be configured.
 
