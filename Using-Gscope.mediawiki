@@ -2,7 +2,7 @@
 
 Due to the rich set of command-line options and configuration settings there are a myriad of ways to use Gscope.  This flexibility dates back to the origins of Cscope.  Unfortunately, all of this flexibility can cause the mis-perception that it is difficult to get started using Gscope.  This couldn't be farther from the truth.  Almost all 'typical' use cases fall into one of these two trivial use models:
 
-# A project that utilizes a single [flat] source directory.
+# A project that utilizes a single <nowiki>[flat]</nowiki> source directory.
 # A project that utilizes a single-root source directory tree.
 
 For the single source directory case use:
@@ -14,9 +14,9 @@ For the single-root source directory tree use:
  # cd my_project_root_dir
  # gscope -R
 
-If this covers your situation [likely] you can stop reading this section now.   The next level of configuration has been utilized by some people in unique situations.
+If this covers your situation <nowiki>[likely]</nowiki> you can stop reading this section now.   The next level of configuration has been utilized by some people in unique situations.
 
-'''Multi Instances:''' One of the more common [but still rare] use models is to utilize multiple instances of Gscope at various levels in the source file directory tree.  Sometimes pruning higher-level redundant source info is desired.
+'''Multi Instances:''' One of the more common <nowiki>[but still rare]</nowiki> use models is to utilize multiple instances of Gscope at various levels in the source file directory tree.  Sometimes pruning higher-level redundant source info is desired.
 
 '''Expanded Include File Search:'''  Another use model expands the scope of include file searching.  This is accomplished via command line option or configuration dialog setting of the "Include File Search Path".   Here's an command line example:
 
@@ -27,7 +27,7 @@ If this covers your situation [likely] you can stop reading this section now.   
 
  # gscope -i myfile_list.txt
 
-There are many more options and exponentially more permutations of options, but you can safely ignore most of them until [if ever] you find a need for them.
+There are many more options and exponentially more permutations of options, but you can safely ignore most of them until <nowiki>[if ever]</nowiki> you find a need for them.
 <br>
 <br>
 
@@ -56,7 +56,7 @@ All of the primary Gscope functions are available from the main window.  This se
 [[images/Gscope_main_tour.png|width=800px]]
 <ol>
 <li>
- '''Query Input:'''  Type, paste or recall [see #6] search text into this field.  Then either click a search button (#2) or press the enter key.  Note:  Pressing the enter key initiates a default search.  The default search is the same type as the last successful search.  The default search button is always highlighted (in this case the "Find C Identifier" is the default search type).
+ '''Query Input:'''  Type, paste or recall <nowiki>[see #6]</nowiki> search text into this field.  Then either click a search button (#2) or press the enter key.  Note:  Pressing the enter key initiates a default search.  The default search is the same type as the last successful search.  The default search button is always highlighted (in this case the "Find C Identifier" is the default search type).
 </li>
 <li>
  '''Search Command:'''  Click any of the 8 search type buttons to perform specific searches using the query data that has been entered.
@@ -64,7 +64,7 @@ All of the primary Gscope functions are available from the main window.  This se
 <li>
  '''Search result status:'''  This status bar reports the results of the most recent search operation.  
 </li>
-<font color=darkred><b>Inside tip:</b> If you slightly misspell a search string, the text in the "Not Found" message in the status bar can be copied and pasted into the Query Input for re-editing [Using the X-windows copy buffer].</font>
+<font color=darkred><b>Inside tip:</b> If you slightly misspell a search string, the text in the "Not Found" message in the status bar can be copied and pasted into the Query Input for re-editing <nowiki>[Using the X-windows copy buffer]</nowiki>.</font>
 <li>
 '''Search results list:'''  Upon successful completion of a search operation, Gscope displays all matching source lines in this list.  Horizontal and/or Vertical scroll bars will be rendered whenever they are needed to browse through the entire results list.  A double-click on any single line will open up the matching source file into your viewer/editor at the point of the selected match<ref>There is a non-default configuration item that allows a single-click to open the matching file (see [[Configuring Gscope#General Tab|Configuring Single-Click Open]]).</ref>.
 </li>
@@ -86,7 +86,7 @@ All of the primary Gscope functions are available from the main window.  This se
 '''Cross Reference Status Icon/Button:''' This icon/button indicates the status of the cross-reference database.  Blue indicates up-to-date while red indicates out-of-date.  Clicking on the blue icon will initiate a cross-reference status check.  Clicking on the red icon will rebuild the cross reference database.
 
 <li>
- '''Source Directory Indicator:'''  This status field indicates the source directory [root] for this session.
+ '''Source Directory Indicator:'''  This status field indicates the source directory <nowiki>[root]</nowiki> for this session.
 </li>
 <li>
 
@@ -138,7 +138,7 @@ The help menu provides 3 items:
 = File Viewer =
 
 Gscope provides a built in file viewer.  The file viewer performs syntax highlighting of the target source code and highlights the source line that was clicked on the search results list.  Selecting different lines in the search result list will move the source code highlight
-to the new line [and file] selected.
+to the new line <nowiki>[and file]</nowiki> selected.
 
 [[images/File_viewer.png|800px]]
 
