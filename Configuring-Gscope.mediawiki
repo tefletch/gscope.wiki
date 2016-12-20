@@ -90,7 +90,7 @@ The 'sticky' <nowiki>cross-session]</nowiki> Gscope start-up preferences are con
 
 '''Automatic Source Code Generation'''
 
-* Local cache storage:  The (preferrably local) storage location for autogen cache data. '''<nowiki>[Default:  /work]</nowiki>'''
+* Local cache storage:  The (preferrably local) storage location for autogen cache data. '''<nowiki>[Default:  /tmp]</nowiki>'''
 
 * My cache path:  (Informational only) The current cache directory path (for this session).
 
