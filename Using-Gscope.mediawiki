@@ -97,7 +97,6 @@ All of the primary Gscope functions are available from the main window.  This se
  '''Search Cancel Button:'''  Press this button to cancel an ongoing search operation (Only live when a search is active).
 </li>
 </ol>
-<br>
 ==Notes==
 <references />
 
