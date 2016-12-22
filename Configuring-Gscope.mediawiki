@@ -66,6 +66,9 @@ The 'sticky' <nowiki>cross-session]</nowiki> Gscope start-up preferences are con
 
 * Use text editor:  Use an external text editor instead of the Gscope file viewer. '''<nowiki>[Default: Disabled]</nowiki>'''.
 
+
+* Text Editor Entry Field:  The path to your favorite text editor.  '''<nowiki>[Default: gnome-terminal --execute vim]</nowiki>'''
+
 <blockquote>
 If your favorite text editor supports the vi-style <nowiki>"+<linenumber>"</nowiki> command line option, you can specify that editor here.  Don't forget to start the editor session within a terminal window if your editor requires a terminal parent.  If you don't, the editor will open on the STDOUT (terminal) of G-scope.
 <p>
@@ -81,7 +84,6 @@ The following editors are known to work with G-scope:<br>
 This is not a comprehensive list.
 </blockquote>
 
-* Text Editor Entry Field:  The path to your favorite text editor.  '''<nowiki>[Default: /bin/vi]</nowiki>'''
 
 '''Close Button:'''  Close the Gscope Preferences Dialog.
 
