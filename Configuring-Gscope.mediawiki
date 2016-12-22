@@ -64,7 +64,22 @@ The 'sticky' <nowiki>cross-session]</nowiki> Gscope start-up preferences are con
 * Use Gscope's built-in file viewer:  Use the built-in, syntax highlighting, file viewer.  '''<nowiki>[Default: Enabled]</nowiki>'''
 * Reuse the File View Window:  Use a single window to view files using the built in file viewer (instead of one file viewer window per source file)  '''<nowiki>[Default: Disabled, irrelevant if File Viewer is disabled]</nowiki>'''.
 
-* Use text editor:  Use an external text editor instead of the Gscope file viewer. '''<nowiki>[Default: Disabled]</nowiki>'''
+* Use text editor:  Use an external text editor instead of the Gscope file viewer. '''<nowiki>[Default: Disabled]</nowiki>'''.
+
+<blockquote>
+If your favorite text editor supports the vi-style <nowiki>"+<linenumber>"</nowiki> command line option, you can specify that editor here.  Don't forget to start the editor session within a terminal window if your editor requires a terminal parent.  If you don't, the editor will open on the STDOUT (terminal) of G-scope.
+<p>
+<p>
+A custom launcher for SlickEdit is built in to G-scope, just enter 'vs' into the Editor Command entry.
+
+The following editors are known to work with G-scope:<br>
+* Vi and all of it's offspring
+* Emacs
+* Nedit
+* Gedit
+* Visual Slickedit (vs)
+This is not a comprehensive list.
+</blockquote>
 
 * Text Editor Entry Field:  The path to your favorite text editor.  '''<nowiki>[Default: /bin/vi]</nowiki>'''
 
