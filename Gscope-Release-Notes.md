@@ -1,4 +1,4 @@
-### Version 2.2 AND Version 3.3(04/25/2017)
+### Version 2.2 AND Version 3.3  (04/25/2017)
 * {gscope, gscope3} Modified tooltip and default values for text editor preferences.
 * {gscope, gscope3} Moderate Refactoring: Reduce reliance on global variables.
 * {gscope, gscope3} De-clutter/simplify "gscope_main" (Main Window) widget tree
