@@ -8,7 +8,6 @@
 ASCII characters (if present) can play havoc with the Gscope compression/search system.  For now we're going to err on the side of being "more open".
 * {gscope3} Fix a missing null-termination bug.
 * {gscope, gscope3} New Feature: Optional site-specific default configuration. Gscope comes with a pre-configured user configuration for first time users.  If those settings are not satisfactory, an optional 'site specific' defaults override can be created.  This is most useful in a multi-user installation.
-
 Create a new 'default' settings file using Gscope [Options-->Startup Preferences] and then copy that modified file to the same directory where the Gscope binary is installed.  The default location for saving user preferences is ~/.gscope/gscoperc
 
 * {gscope3} Finalized the glade configuration for gscope3.  The gscope UI functionality under gtk3 is now almost fully implemented.
