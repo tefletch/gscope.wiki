@@ -1,3 +1,14 @@
+### Version 2.6 AND Version 3.6 (5/12/2017)
+* Lots of code cleanup
+    * Elimination of virtually all application global variables
+    * Incorporation of fixes suggested by various static analysis tools
+    * Consolidation all all pre-callback initialization tasks into one location
+    * Replaced many [carefully crafted, but vulnerable] static working buffers for sprintf() with asprintf().  Since asprintf() is a "non-standard" C library GNU extension some concern has been expressed about gscope portability.  The decision to migrate is based on the belief that currently [lack of support] is limited to a small and diminishing collection of targeted distros/platforms [Used for software development].
+* Replaced instances of the "weak symbol" hack [for dealing with very old GTK 2.x libraries] with explicit version checking.
+* Lots of autotool cleanup [thanks to HBBroeker]
+* Fix Gscope3 "make install" to copy the UI xml data file to the proper installation location.
+
+
 ### Version 2.2 AND Version 3.3  (04/25/2017)
 * {gscope, gscope3} Modified tooltip and default values for text editor preferences.
 * {gscope, gscope3} Moderate Refactoring: Reduce reliance on global variables.
