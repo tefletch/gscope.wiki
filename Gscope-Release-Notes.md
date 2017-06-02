@@ -1,3 +1,14 @@
+### Version 2.8 AND Version 3.8 (6/2/2017)
+* Fixed a bug where gscope would occasionally [and incorrectly] add a _DIRECTORY_ [whose name happened to match a source base filename] to its source _FILE_ list.
+* More autotool [config.h] cleanup
+* Fixed a bug where results and status info were corrupted because the search term happened to contain pango markup characters [that weren't properly escaped].
+* Add asprintf() check to autotools configuration, substitute local implementation if GNU functionality is not available on the build platform.
+* Change fileview back to monospaced font.  Fixed bugs in gscope3 [GTK3] implementation of fileview.
+* Gscope3: Fix up GTK3 default style modifications for treeview.  Recent GTK3 versions seem to have broken the gscope customized treeview rules highlighting style (again).  Give up on rules-hint (simulation) for now.
+* Modified the gscope recursive source file search function to always ignore CM-tool meta-data directories [.svn & .git].
+* Fixed a buffer overflow bug.  Faulty buffer overflow logic was allowing large symbols to overrun the internal search pattern buffer [di-code expansion was not being properly tracked].  The bug only showed up when ridiculously large [>500 byte, 8-bit, UTF8-Encoded symbols were encountered].  Fixed the overflow logic and expanded the max allowed symbol size Gscope now allows to 1024 bytes.  Any [expanded] symbol larger than 1024 will cause gscope to complain, and it will truncate the symbol.
+
+
 ### Version 2.6 AND Version 3.6 (5/12/2017)
 * Lots of code cleanup
     * Elimination of virtually all application global variables
