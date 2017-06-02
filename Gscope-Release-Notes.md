@@ -1,4 +1,4 @@
-### Version 2.8 AND Version 3.8 (6/2/2017)
+### Version 2.8 and Version 3.8 (6/2/2017)
 * Fixed a bug where gscope would occasionally [and incorrectly] add a _DIRECTORY_ [whose name happened to match a source base filename] to its source _FILE_ list.
 * More autotool [config.h] cleanup
 * Fixed a bug where results and status info were corrupted because the search term happened to contain pango markup characters [that weren't properly escaped].
