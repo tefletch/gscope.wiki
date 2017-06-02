@@ -6,7 +6,7 @@
 * Change fileview back to monospaced font.  Fixed bugs in gscope3 [GTK3] implementation of fileview.
 * Gscope3: Fix up GTK3 default style modifications for treeview.  Recent GTK3 versions seem to have broken the gscope customized treeview rules highlighting style (again).  Give up on rules-hint (simulation) for now.
 * Modified the gscope recursive source file search function to always ignore CM-tool meta-data directories [.svn & .git].
-* Fixed a buffer overflow bug.  Faulty buffer overflow logic was allowing large symbols to overrun the internal search pattern buffer [di-code expansion was not being properly tracked].  The bug only showed up when ridiculously large [>500 byte, 8-bit, UTF8-Encoded symbols were encountered].  Fixed the overflow logic and expanded the max allowed symbol size Gscope now allows to 1024 bytes.  Any [expanded] symbol larger than 1024 will cause gscope to complain, and it will truncate the symbol.
+* Fixed a buffer overflow bug.  Faulty buffer overflow logic was allowing large symbols to overrun the internal search pattern buffer [di-code expansion was not being properly tracked].  The bug only showed up when ridiculously large [>500 byte, 8-bit, UTF8-Encoded symbols were encountered].  Fixed the overflow logic and expanded the max allowed symbol size to 1024 bytes.  Any [expanded] symbol larger than 1024 will cause gscope to complain, and it will truncate the symbol.
 
 
 ### Version 2.6 AND Version 3.6 (5/12/2017)
