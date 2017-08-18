@@ -1,4 +1,12 @@
-### Version 2.8 and Version 3.8 (6/2/2017)
+### Version 2.10 and Version 3.10 (18-Aug-2017)
+* For the first time in more than a decade, updated the (cscope-originated) scanner for gscope.  The change handles some valid C source scenarios that were confusing the old scanner.  On a large source file repository, with millions of symbols, this caused the cross reference information for thousands of mis-characterized symbols to be catalogued correctly [or at least "better"].  The largest improvement is the detection of C function "Definitions" [the target of the fix] that were previously missing, but there were plenty of other incidental improvements.  Most folks never saw the old problem so don't expect massively different results.
+* Fixed a corner-case file descriptor leak.
+* Fixed a corner-case buffer-overflow vulnerability.
+* Introduced a performance enhancement for the recursive source search logic.  Tree walking is appreciably faster.
+* Fixed a fread() function call corner case [ignored short-read return value].
+
+
+### Version 2.8 and Version 3.8 (02-Jun-2017)
 * Fixed a bug where gscope would occasionally [and incorrectly] add a _DIRECTORY_ [whose name happened to match a source base filename] to its source _FILE_ list.
 * More autotool [config.h] cleanup
 * Fixed a bug where results and status info were corrupted because the search term happened to contain pango markup characters [that weren't properly escaped].
@@ -9,7 +17,7 @@
 * Fixed a buffer overflow bug.  Faulty buffer overflow logic was allowing large symbols to overrun the internal search pattern buffer [di-code expansion was not being properly tracked].  The bug only showed up when ridiculously large [>500 byte, 8-bit, UTF8-Encoded symbols were encountered].  Fixed the overflow logic and expanded the max allowed symbol size to 1024 bytes.  Any [expanded] symbol larger than 1024 will cause gscope to complain, and it will truncate the symbol.
 
 
-### Version 2.6 AND Version 3.6 (5/12/2017)
+### Version 2.6 AND Version 3.6 (12-May-2017)
 * Lots of code cleanup
     * Elimination of virtually all application global variables
     * Incorporation of fixes suggested by various static analysis tools
@@ -20,7 +28,7 @@
 * Fix Gscope3 "make install" to copy the UI xml data file to the proper installation location.
 
 
-### Version 2.2 AND Version 3.3  (04/25/2017)
+### Version 2.2 AND Version 3.3  (25-Apr-2017)
 * {gscope, gscope3} Modified tooltip and default values for text editor preferences.
 * {gscope, gscope3} Moderate Refactoring: Reduce reliance on global variables.
 * {gscope, gscope3} De-clutter/simplify "gscope_main" (Main Window) widget tree
@@ -36,5 +44,5 @@ Create a new 'default' settings file using Gscope [Options-->Startup Preferences
 
 
 
-### Version 2.1 (12/15/2016)
+### Version 2.1 (15-Dec-2016)
 * Initial open source release of gscope
