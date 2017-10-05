@@ -1,3 +1,10 @@
+### Version 2.12 and Version 3.12 (05-Oct-2017)
+* Added built-in support for several popular text editors that don't utilize the quasi-standard unix-style command line arguments [for offset editing in a file]:
+* * Microsoft VS-Code editor (code)
+* * Atom editor (atom)
+* * Sublime editor (subl | sublime_text)
+
+
 ### Version 2.10 and Version 3.10 (18-Aug-2017)
 * For the first time in more than a decade, updated the (cscope-originated) scanner for gscope.  The change handles some valid C source scenarios that were confusing the old scanner.  On a large source file repository, with millions of symbols, this fix causes the cross reference information for thousands of mis-characterized symbols to be catalogued correctly [or at least "better"].  The largest improvement is the detection of C function "Definitions" [the target of the fix] that were previously missing, but there were plenty of other incidental improvements.  Most folks never saw the old problem so don't expect massively different results.
 * Fixed a corner-case file descriptor leak.
