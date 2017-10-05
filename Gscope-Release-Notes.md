@@ -1,8 +1,8 @@
 ### Version 2.12 and Version 3.12 (05-Oct-2017)
 * Added built-in support for several popular text editors that don't utilize the quasi-standard unix-style command line arguments [for offset editing in a file]:
-* * Microsoft VS-Code editor (code)
-* * Atom editor (atom)
-* * Sublime editor (subl | sublime_text)
+ * Microsoft VS-Code editor (code)
+ * Atom editor (atom)
+ * Sublime editor (subl | sublime_text)
 
 
 ### Version 2.10 and Version 3.10 (18-Aug-2017)
