@@ -1,5 +1,5 @@
 ### Version 2.14 and Version 3.14 (28-Feb-2018) (Beta Release)
-* Add Static Function Call analysis.  To access, right-click on any search result record and select the "Static Call Analysis" menu option.
+* Add Static Function Call analysis.  To access, right-click on any search result record and select the "Static Call Analysis" context menu option.
 
 ### Version 2.12 and Version 3.12 (05-Oct-2017)
 * Added built-in support for several popular text editors that don't utilize the quasi-standard unix-style command line arguments [for offset editing in a file]:
