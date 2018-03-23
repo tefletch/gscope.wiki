@@ -1,3 +1,15 @@
+### Version 2.16 and Version 3.16 (23-Mar-2018)
+* Upgraded Static Function Call analysis.
+  * New/improved Browser window layout and functionality.
+  * Added column width adjusters and removed column-width sliders
+  * New default custom-style properties for Browser-related widgets.
+    * New header style
+    * All expanded nodes are rendered in a colored box.
+  * Significant browser code refactoring and readability improvements.
+  * Browser support data simplification/reduction.
+  * Add Location info [file and line #] to each node of the call tree (just hover over the node of interest)
+* Eliminated stray leading character in "Find all functions" operation displayed results.
+
 ### Version 2.14 and Version 3.14 (28-Feb-2018) (Beta Release Only)
 * Add Static Function Call analysis.  To access, right-click on any search result record and select the "Static Call Analysis" context menu option.
 
