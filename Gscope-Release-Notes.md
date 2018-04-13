@@ -2,7 +2,7 @@
 * Eliminate Gscope start-up noise on the shell command line when automatic source file generation is enabled.  This issue surfaced on Ubuntu systems that link the System Shell (/bins/sh) to /bin/dash.  Issue resolved by utilizing Posix compliant redirection.
 * Added improved auto-generated source file statistics to session info (i) tool-tip.
 * Reconciled Gscope/Gscope3 user interface differences [Gscope UI layout --> Gscope3 UI layout].  Both versions present a similar experience.  Reminder: Both versions implement full functionality [they always have].
-* The most visible UI difference is the addition of the [View] top level menu item to Gscope [it now mirrors Gscope3.
+* The most visible UI difference is the addition of the [View] top level menu item to Gscope [it now mirrors Gscope3].
 * Added new Main Menu item [View-->AutoGen Errors]
 
 ### Version 2.16 and Version 3.16 (23-Mar-2018)
