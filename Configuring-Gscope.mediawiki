@@ -44,7 +44,7 @@
 
 = Start-up Preferences =
 
-The 'sticky' <nowiki>[session-to-session]</nowiki> Gscope start-up preferences are configured via the 5 tabs of the "Start-up Preferences" dialog.  This dialog is accessed from the main Gscope window using the "Options-->Start-up Preferences" menu item.
+The 'sticky' <nowiki>[session-to-session]</nowiki> Gscope start-up preferences are configured using the various tabs in the "Start-up Preferences" dialog.  This dialog is accessed from the main Gscope window using the "Options-->Start-up Preferences" menu item.
 
 
 == Search and View Tab ==
