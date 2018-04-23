@@ -108,10 +108,6 @@ All of the primary Gscope functions are available from the main window.  This se
 
 *'''Rebuild Cross Reference:'''  Use this command when the cross reference database is out of sync with recent source file updates.  By default, only the files that have been added/removed/changed are processed.
 
-*'''List all functions:''' Use this command to list all function definitions in the set of source files found by Gscope.
-
-*'''Session Statistics:''' Use this command to show cross reference statistics for the current session.
-
 *'''Save Results As:''' This command saves the contents of the most current search results list to a file.  The command supports output of .html, .txt and .csv file formats.
 
 *'''Clear Query History Pane:''' Erase all entries currently present in the history pane.
@@ -127,6 +123,14 @@ All of the primary Gscope functions are available from the main window.  This se
 == Options Menu ==
 
 The options menu items are described in [[Configuring_Gscope#Quick Config (Transient) Settings|Configuring Gscope]].
+
+== View Menu ==
+
+*'''Session Statistics:''' Use this command to show cross reference statistics for the current session.
+
+*'''List all functions:''' Use this command to list all function definitions in the set of source files found by Gscope.
+
+*'''AutoGen Errors:''' List all files that encountered an automatic source file generation error.  This is almost always due to a missing import/include file dependency.  This item is only active if your preferences are configured with Automatic Source Code Generation enabled.  Gscope does the best it can with what it can see.  All possible generated files are created.  Auto-source files with errors are skipped.  This listing reports the auto-source files found that failed auto-generation.
 
 == Help Menu ==
 
