@@ -126,6 +126,8 @@ The options menu items are described in [[Configuring_Gscope#Quick Config (Trans
 
 == View Menu ==
 
+[[images/Gscope_view.png]]
+
 *'''Session Statistics:''' Use this command to show cross reference statistics for the current session.
 
 *'''List all functions:''' Use this command to list all function definitions in the set of source files found by Gscope.
@@ -134,10 +136,13 @@ The options menu items are described in [[Configuring_Gscope#Quick Config (Trans
 
 == Help Menu ==
 
-The help menu provides 3 items:
+[[images/Gscope_help.png]]
 
-#'''Usage:'''  Summary command line options description.
+The help menu provides these options:
+
+#'''Usage:''' Summary command line options description.
 #'''Setup:''' Environment configuration information.
+#'''Gscope Wiki:''' Various links to this Wiki.
 #'''About:''' About Gscope (Version/build information).
 
 = File Viewer =
