@@ -53,7 +53,7 @@ By default, Gscope creates and maintains its startup configuration in the users 
 All of the primary Gscope functions are available from the main window.  This section describes the various components of the main window.
 <p>
 </p>
-[[images/Gscope_main_tour.png|width=800px]]
+[[images/Gscope_main_tour1.png|width=800px]]
 <ol>
 <li>
  '''Query Input:'''  Type, paste or recall <nowiki>[see #6]</nowiki> search text into this field.  Then either click a search button (#2) or press the enter key.  Note:  Pressing the enter key initiates a default search.  The default search is the same type as the last successful search.  The default search button is always highlighted (in this case the "Find C Identifier" is the default search type).
