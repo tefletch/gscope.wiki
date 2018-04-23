@@ -122,7 +122,7 @@ All of the primary Gscope functions are available from the main window.  This se
 
 == Options Menu ==
 
-The options menu items are described in [[Configuring_Gscope#Quick Config (Transient) Settings|Configuring Gscope]].
+The options menu items are described in [[Configuring_Gscope Settings|Configuring Gscope]].
 
 == View Menu ==
 
