@@ -3,3 +3,4 @@
 [Configuring Gscope](Configuring-Gscope)<br>
 [Package Dependencies](Package-Dependencies)<br>
 [Release Notes](Gscope-Release-Notes)
+[Archived Release Notes](Pre open-source release notes)
