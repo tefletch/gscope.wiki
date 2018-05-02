@@ -1,12 +1,13 @@
-<font color="green">'''Version 1.48'''  9/22/2016 (General Release)</font>
+'''Version 1.48  9/22/2016 (General Release)'''
 * Improved messaging for auto-source generation errors (protobuf source generation).
 * Re-sync with open-source Cscope lexical scanner [it's been 10 years]
 * Fixed an actual bug in the upstream scanner code related to parsing of the #endif directive.   An overly greedy {comment} regular expression was swallowing actual code that existed between two sets of /* */ [multiline] comments.  When first comment had the form of /*<anything>**/  <font color="blue">(note the two *'s) like: /******/</font>, in the special case of #if immediately following a #endif.   For example:
-<pre>#endif <comment 1 with **/>
+
+#endif <comment 1 with **/>
 <actual code>
 <comment2>
 #if 
-</pre>
+
 was erroneously matched as a single comment and swallowing the <actual code> in the process.  The practical effect of this bug was to corrupt the curly-bracket depth count for a file causing all subsequent function definition to be missed by the cross-reference builder.  Only the "function definitions" were missed, the function name was captured as an identifier.
 * The lexical analysis statistics on the Session Statistics dialog were a little cryptic and misleading.  Cleaned up the definitions and formats. 
 
