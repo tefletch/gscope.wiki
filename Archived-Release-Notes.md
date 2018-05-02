@@ -1,7 +1,7 @@
 ## Version 1.48  9/22/2016 (General Release)
 * Improved messaging for auto-source generation errors (protobuf source generation).
 * Re-sync with open-source Cscope lexical scanner [it's been 10 years]
-* Fixed an actual bug in the upstream scanner code related to parsing of the #endif directive.   An overly greedy {comment} regular expression was swallowing actual code that existed between two sets of /* */ [multiline] comments.  When first comment had the form of /*<anything>**/  <font color="blue">(note the two *'s) like: /******/</font>, in the special case of #if immediately following a #endif.   For example:
+* Fixed an actual bug in the upstream scanner code related to parsing of the #endif directive.   An overly greedy {comment} regular expression was swallowing actual code that existed between two sets of `/* */` [multiline] comments.  When the first comment had the form of `/*<anything>**/` **(note the two, or more \*'s)**, in the special case of #if immediately following a #endif.   For example:
 
 `#endif <comment 1 with **/>`<br>
 `<actual code>`<br>
@@ -149,7 +149,7 @@ Version 1.28 9/9/2013 (General Release)
  *Bug fix: "Find Symbol" search was not displaying the correct function context for symbol matches.  It was marking everything as <global>.
 * Fix minor memory leaks.
 * Bug fix:  Fix a cross reference build bug when -S command line option is used
-* Add Cross Reference status icon/button.  Blue icon [[file:Refresh_blue.png|20px|link=]] indicates cross reference is up-to-date.  Red icon [[file:Refresh_red.png|20px|link=]] indicates cross reference is out-of-date.  Clicking on the blue icon will initiate an immediate cross reference status check [there is a periodic automatic check as well].  Clicking on the red icon will rebuild the cross-reference database.
+* Add Cross Reference status icon/button.  The Blue "update" icon indicates that the cross reference is up-to-date.  The Red "update" icon indicates that the cross reference is out-of-date.  Clicking on the blue icon will initiate an immediate cross reference status check [there is a periodic automatic check as well].  Clicking on the red icon will rebuild the cross-reference database.
 
 
 Version 1.27  8/28/2013  (Not-Released)
