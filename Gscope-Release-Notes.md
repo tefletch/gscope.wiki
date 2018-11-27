@@ -1,3 +1,9 @@
+### Version 2.19 and Version 3.18 (11-Nov-2018)
+* Fix hard-coded pixmap path in default CSS.
+* Add support for kate/kwrite and alt vscode editors
+* Fix up obsolete helper-links in missing package error messages.
+* Normalize text in status update bar.  Add incremental match count to status info.
+
 ### Version 2.18 and Version 3.18 (12-Apr-2018)
 * Eliminate Gscope start-up noise on the shell command line when automatic source file generation is enabled.  This issue surfaced on Ubuntu systems that link the System Shell (/bins/sh) to /bin/dash.  Issue resolved by utilizing Posix compliant redirection.
 * Added improved auto-generated source file statistics to session info (i) tool-tip.
