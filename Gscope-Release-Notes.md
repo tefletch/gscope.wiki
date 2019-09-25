@@ -1,3 +1,6 @@
+### Version 2.20 and Version 3.20 (24-Sep-2019)
+* Added -geometry option to the Gscope Command Line
+
 ### Version 2.19 and Version 3.18 (11-Nov-2018)
 * Fix hard-coded pixmap path in default CSS.
 * Add support for kate/kwrite and alt vscode editors
