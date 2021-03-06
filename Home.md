@@ -6,6 +6,10 @@ Gscope is a software development tool used to browse C/C++ <nowiki>[and other]</
 Gscope was originally developed as GUI front end to the classic Unix application "cscope'.  While portions of original cscope code remains part of gscope, cross-porting, bug fixes, performance enhancements and database format changes to the original ccsope code makes gscope a unique and independent fork of the original cscope open source project.
 
 # Features
+Extremely easy to get started.  Just type: gscope -R at the root of your source tree.
+
+Highly optimized code.  Very fast parsing and searching.  Scales to huge data sets (Verified across 100K files, 20M lines)
+
 Gscope provides all of the search functionality of classic cscope:
 
 - **Search for**
@@ -24,9 +28,10 @@ Gscope provides all of the search functionality of classic cscope:
     - Yacc/Bison
 
 In addition to core search functionality, Gscope provides these additional capabilities:
-* A modern GUI
+* A GTK2 or GTK3 based GUI implementation
+* A graphical function (static) call browser
 * Interactive search history/recall/edit
-* Provides graceful interrupt/cancel of lengthy search operations.
+* Graceful interrupt/cancel of lengthy search operations.
 * Save and load search history (between sessions)
 * Save search results to file (Multiple formats: HTML, plain text and CSV)
 * "List all functions" command
