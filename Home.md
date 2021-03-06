@@ -39,20 +39,22 @@ In addition to core search functionality, Gscope provides these additional capab
 * "Sticky" application start-up configuration options.
 * Advanced source file search (including recursive directory search with filtering)
 * Enhanced include file search (include search path)
-* Extensive behavior configuration options.
+* Highly Configurable, but carefully crafted defaults.  The default configuration works for most users 'right out of the box'
 * Reliable and intelligent re-parsing cross reference data
 * 35% Faster source parsing than classic cscope with ~10% smaller cross reference data files.<br>Performance is file I/O limited and is drastically improved when a large file cache <nowiki>[with lots of<br>cache hits]</nowiki> is active.
 * Built in, syntax highlighting text viewer.
 * Expanded text editor compatibility (including SlickEdit integration).
+* Customizable Site-wide defaults
 
 # Why Use Gscope?
 As a developer, you might ask:  Can't I get the same results using grep?  Or maybe you have a modern text editor and/or IDE that builds some of this information for you.
 
-The answer boils down to 3 characteristics:
+The answer boils down to 4 characteristics:
 
 1. Speed
 1. Simplicity
 1. Scope
+1. Forgiving
 
 **Speed - Application Performance**<br>
 Gscope is a natively compiled (and optimized) C program that can parse and look-up data extremely quickly from very large source data sets.  It can also handle insanely large<sup>[\[1\]](#myfootnote1)</sup> search results   (hundreds of thousands of hits with tens of thousands of characters-per-source-line).
@@ -73,6 +75,8 @@ Unlike some IDEs and Text editors, Gscope parses ALL of the source files in the 
 source search parameters, independent of the subset of files utilized by a specific product build.  This is useful when many targets are built from various sub-sets of files in a multiple product source code repository and all variants need to be maintained.  Both models (single-subset or all-files search)
 have their place.  Gscope is an "all inclusive" alternative.
 
+**Forgiving**<br>
+Gscope can parse and search code that does not currently compile.  Some IDEs will not provide any symbolic cross-referencing unless the code compiles.  Missing files and simple syntax or structural errors do not prevent Gscope from analyzing whatever it can parse.  The fuzzy parser is very tolerant and makes the best of what it can process. Of course there are limitations.  A code tree that is grossly (lexically) broken will not generate a lot of interesting cross reference data.
 
 # Notes
 <a name="myfootnote1">1</a>:  The utility of these very large search results can be somewhat dubious unless you are trying build a catalog. (see "Save Results As" command)
