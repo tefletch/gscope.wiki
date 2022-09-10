@@ -4,4 +4,4 @@
 [Package Dependencies](Package-Dependencies)<br>
 [Release Notes](Gscope-Release-Notes)<br>
 [Archived Release Notes](Archived-Release-Notes)
-[Trouble
+[Troubleshooting Pathological Loops in Recursive Directory Processing](Troubleshooting Pathological Loops in Recursive Directory Processing)
