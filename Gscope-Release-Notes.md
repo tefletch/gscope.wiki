@@ -1,3 +1,21 @@
+### Version 2.22 and Version 3.22 (23-Nov-2022)
+* Fixed multiple memory/resource leaks
+    * app_config.c: Initial App configuration
+    * display.c: Load History
+    * search.c: All save-results functions
+* Fix premature object release (reference after free) in fileview.c
+* Move 'returned` pointer off of the function stack (possible ptr corruption) in search.c
+* Refactor 'Save Results' reports (text, csv and html) in search.c
+* Fixed potential buffer overflow in callbacks.c:show_context menu
+* gscope3: UI update: Add horizontal and vertical grid lines to search results treeview
+* gscope3: UI update: Eliminate all deprecated CSS style warnings
+* gscope3: UI update: Change search button geometry to replicate (the more compact) gscope2 button sizing.
+* gscope3: UI update: Increment gscope.css version number to force automatic update for all users.
+* gscope3: UI update: Restore button animations/transitions.  Note: newer versions of GTK3 restored the original transition behavior.  For backwards compatibility, these changes are retained but may be eliminated in the future.
+
+
+
+
 ### Version 2.20 and Version 3.20 (24-Sep-2019)
 * Added -geometry option to the Gscope Command Line
 
